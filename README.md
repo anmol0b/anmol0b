@@ -2,7 +2,7 @@
 
 Software engineer in India writing **Rust**, **Solana programs** and **AI agent tooling**.
 
-Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https://github.com/openclaw/openclaw), [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), [Orca](https://github.com/stablyai/orca) and [opencode](https://github.com/anomalyco/opencode).
+Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https://github.com/openclaw/openclaw), [Paradev](https://github.com/ParadevAI/Paradev), [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), [Orca](https://github.com/stablyai/orca) and [opencode](https://github.com/anomalyco/opencode).
 
 ## 🔧 What I'm building
 
@@ -21,6 +21,7 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 
 **AI**
 
+- **[OpenClaw Templates](https://github.com/anmol0b/openclaw-templates)**: nine engineering Templates for OpenClaw, published on ClawHub: issue and PR triage, CI failure triage, dependency and security alert review, release notes and stale-work cleanup. Every GitHub write needs your OK.
 - **[AgentGauge](https://github.com/anmol0b/AgentGauge)**: benchmark AI coding agents on real bug-fix tasks from your own codebase, in Docker sandboxes, with pass rates, cost, latency and confidence intervals.
 - **[Traceify](https://github.com/anmol0b/Traceify)**: chat with any public X profile, using RAG over their tweets.
 - **[VoxAI](https://github.com/anmol0b/VoxAI)**: end-to-end voice assistant pipeline.
@@ -29,7 +30,7 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 
 ## 🦞 Open source
 
-**[OpenClaw](https://github.com/openclaw/openclaw)**: fixes across the macOS app, Templates, Android, Talk and the Gateway. Selected:
+**[OpenClaw](https://github.com/openclaw/openclaw)**: fixes across the macOS app, Templates, Android, Talk and the Gateway. Credited in the release notes of 10 releases, from [2026.10.8](https://github.com/openclaw/openclaw/releases/tag/v2026.10.8) to [2026.12.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1). Selected:
 
 - [#187000](https://github.com/openclaw/openclaw/pull/187000): the macOS app no longer quits with "Client credentials unavailable" after an in-place update
 - [#186107](https://github.com/openclaw/openclaw/pull/186107): iMessage replies keep working after app updates, without re-granting Automation
@@ -38,8 +39,17 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 - [#183280](https://github.com/openclaw/openclaw/pull/183280): the macOS dashboard recovers after its web content process crashes
 - [#187734](https://github.com/openclaw/openclaw/pull/187734) / [#187664](https://github.com/openclaw/openclaw/pull/187664): the macOS app keeps secrets and Gateway auth when a config save fails or Tailscale exposure is turned off
 - [#192394](https://github.com/openclaw/openclaw/pull/192394) / [#194782](https://github.com/openclaw/openclaw/pull/194782): Android offers retry on a TLS timeout and stops reconnecting to a Gateway that never connected
+- [#206609](https://github.com/openclaw/openclaw/pull/206609): Android Talk explains what to do when mic access is permanently denied, instead of doing nothing
 - [#191950](https://github.com/openclaw/openclaw/pull/191950) / [#182919](https://github.com/openclaw/openclaw/pull/182919): Talk stops claiming cancelled work finished; the GPT-Live relay survives output arriving before mic input
 - [Full list →](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged)
+
+**[Paradev](https://github.com/ParadevAI/Paradev)**
+
+- [#10317](https://github.com/ParadevAI/Paradev/pull/10317): a finished Claude subagent no longer shows as running again for up to 10 minutes
+- [#10308](https://github.com/ParadevAI/Paradev/pull/10308): managed skills survive when the Claude and agents skills folders are linked
+- [#10304](https://github.com/ParadevAI/Paradev/pull/10304): chats resumed after an app update keep their reasoning effort and fast mode
+- [#10307](https://github.com/ParadevAI/Paradev/pull/10307): Clear Status keeps ended agent bindings ended, so the resume offer stays
+- [#9492](https://github.com/ParadevAI/Paradev/pull/9492): the repository picker fails with a clear message instead of loading for minutes when `gh` is slow
 
 **[Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)**
 
@@ -59,7 +69,6 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 
 - [networking](https://github.com/cb7chaitanya/networking): TCP timestamps for RTT and PAWS ([#23](https://github.com/cb7chaitanya/networking/pull/23)), SYN backlog and SYN flood protection ([#18](https://github.com/cb7chaitanya/networking/pull/18))
 - [opencode](https://github.com/anomalyco/opencode/pull/58144): contain plugin slots and routes that render bare text in the TUI
-- [Paradev](https://github.com/ParadevAI/Paradev/pull/9492): bound the GitHub repository walk with one deadline
 - [ossdotnow](https://github.com/collabute/ossdotnow/pull/167): project launch scheduling
 
 **Co-authored**: merged PRs opened by maintainers or bots that carry my commits or build on my fix
