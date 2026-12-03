@@ -77,14 +77,23 @@ def excluded(repo):
     return repo in EXCLUDE or repo.split("/")[0] in EXCLUDE
 
 
-def line(repo, counts):
-    parts = []
-    for label, state, qualifier in STATES:
-        if counts.get(state, 0):
-            link = f"https://github.com/{repo}/pulls?q=" + urllib.parse.quote_plus(f"is:pr author:{USER} {qualifier}")
-            parts.append(f"[{counts[state]} {label}]({link})")
+def link(repo, qualifier):
+    return f"https://github.com/{repo}/pulls?q=" + urllib.parse.quote_plus(f"is:pr author:{USER} {qualifier}")
+
+
+def row(repo, counts):
+    cells = []
+    for _, state, qualifier in STATES:
+        n = counts.get(state, 0)
+        cells.append(f"[{n}]({link(repo, qualifier)})" if n else "–")
     name = repo.split("/")[1]
-    return f"- [{name}](https://github.com/{repo}): " + " · ".join(parts)
+    return f"| [{name}](https://github.com/{repo}) | " + " | ".join(cells) + " |"
+
+
+def table(repos, counts):
+    header = "| Project | " + " | ".join(label.capitalize() for label, _, _ in STATES) + " |"
+    align = "| :-- | " + " | ".join(":-:" for _ in STATES) + " |"
+    return "\n".join([header, align] + [row(r, counts[r]) for r in repos])
 
 
 def replace_block(readme, start, end, body):
@@ -106,7 +115,7 @@ def main():
     shown = [r for r, c in counts.items()
              if c.get("MERGED", 0) >= MIN_MERGED and stars[r] >= MIN_STARS]
     shown.sort(key=lambda r: (-counts[r].get("MERGED", 0), -sum(counts[r].values()), r.lower()))
-    body = "\n".join(line(r, counts[r]) for r in shown)
+    body = table(shown, counts)
 
     with open("README.md", encoding="utf-8") as f:
         readme = f.read()
