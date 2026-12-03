@@ -80,7 +80,7 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 - [openclaw](https://github.com/openclaw/openclaw): 48 merged · 20 open
 - [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): 13 merged
 - [orca](https://github.com/stablyai/orca): 6 merged · 1 open
-- [Paradev](https://github.com/ParadevAI/Paradev): 3 merged · 12 open
+- [Paradev](https://github.com/ParadevAI/Paradev): 5 merged · 10 open
 - [networking](https://github.com/cb7chaitanya/networking): 3 merged · 1 open
 - [ossdotnow](https://github.com/collabute/ossdotnow): 2 merged
 - [opencode](https://github.com/anomalyco/opencode): 1 merged · 1 open
