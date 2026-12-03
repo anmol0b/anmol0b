@@ -1,4 +1,4 @@
-"""Find every repo you've contributed PRs to, rank by merged PRs, and rewrite the README section.
+"""Find every repo you've contributed PRs to, rank by merged PRs, list open PRs, and rewrite the README.
 
 Counts come from the GraphQL `user.pullRequests` connection, not the search API:
 GitHub search silently misses some PRs (e.g. every PR in stablyai/orca), which made
@@ -29,6 +29,7 @@ STATES = [
 ]
 
 START, END = "<!-- OSS:START -->", "<!-- OSS:END -->"
+OPEN_START, OPEN_END = "<!-- OPEN:START -->", "<!-- OPEN:END -->"
 
 QUERY = """
 query($login: String!, $after: String) {
@@ -37,6 +38,11 @@ query($login: String!, $after: String) {
       pageInfo { hasNextPage endCursor }
       nodes {
         state
+        number
+        title
+        url
+        isDraft
+        createdAt
         repository { nameWithOwner stargazerCount isPrivate owner { login } }
       }
     }
@@ -82,8 +88,31 @@ def line(repo, counts):
     return f"- [{name}](https://github.com/{repo}): " + " · ".join(parts)
 
 
+def open_section(open_prs):
+    """Open, non-draft PRs grouped by repo, most open first, each repo collapsed."""
+    by_repo = {}
+    for pr in open_prs:
+        by_repo.setdefault(pr["repository"]["nameWithOwner"], []).append(pr)
+    blocks = []
+    for repo in sorted(by_repo, key=lambda r: (-len(by_repo[r]), r.lower())):
+        prs = sorted(by_repo[repo], key=lambda p: p["createdAt"], reverse=True)
+        items = "\n".join(f"- [#{p['number']}]({p['url']}): {escape(p['title'])}" for p in prs)
+        name = repo.split("/")[1]
+        blocks.append(f"<details>\n<summary>{name}: {len(prs)} open</summary>\n\n{items}\n\n</details>")
+    return "\n\n".join(blocks)
+
+
+def escape(text):
+    return text.replace("<", "&lt;").replace(">", "&gt;")
+
+
+def replace_block(readme, start, end, body):
+    return re.sub(re.escape(start) + r".*?" + re.escape(end),
+                  lambda _: f"{start}\n{body}\n{end}", readme, flags=re.S)
+
+
 def main():
-    counts, stars = {}, {}
+    counts, stars, open_prs = {}, {}, []
     for pr in all_prs():
         r = pr["repository"]
         repo = r["nameWithOwner"]
@@ -92,6 +121,8 @@ def main():
         stars[repo] = r["stargazerCount"]
         c = counts.setdefault(repo, {})
         c[pr["state"]] = c.get(pr["state"], 0) + 1
+        if pr["state"] == "OPEN" and not pr["isDraft"] and r["stargazerCount"] >= MIN_STARS:
+            open_prs.append(pr)
 
     shown = [r for r, c in counts.items()
              if c.get("MERGED", 0) >= MIN_MERGED and stars[r] >= MIN_STARS]
@@ -100,13 +131,14 @@ def main():
 
     with open("README.md", encoding="utf-8") as f:
         readme = f.read()
-    readme = re.sub(re.escape(START) + r".*?" + re.escape(END),
-                    lambda _: f"{START}\n{body}\n{END}", readme, flags=re.S)
+    readme = replace_block(readme, START, END, body)
+    readme = replace_block(readme, OPEN_START, OPEN_END, open_section(open_prs))
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme)
 
     for r in shown:
         print(f"{counts[r].get('MERGED', 0):>3} merged  {r}")
+    print(f"{len(open_prs):>3} open PRs listed")
 
 
 if __name__ == "__main__":
