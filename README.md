@@ -83,92 +83,18 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 - [openclaw#183706](https://github.com/openclaw/openclaw/pull/183706): goals created mid-turn keep running after delegated work
 - [opencode#59144](https://github.com/anomalyco/opencode/pull/59144): macOS Cmd+Q finishes quitting after shutdown (builds on my diagnosis in [#58949](https://github.com/anomalyco/opencode/pull/58949))
 
-**Merged PRs by project** (updated daily)
+**PRs by project** (updated daily)
 
 <!-- OSS:START -->
-- [openclaw](https://github.com/openclaw/openclaw): 48 merged · 20 open
-- [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): 13 merged
-- [orca](https://github.com/stablyai/orca): 6 merged · 1 open
-- [Paradev](https://github.com/ParadevAI/Paradev): 5 merged · 10 open
-- [networking](https://github.com/cb7chaitanya/networking): 3 merged · 1 open
-- [ossdotnow](https://github.com/collabute/ossdotnow): 2 merged
-- [opencode](https://github.com/anomalyco/opencode): 1 merged · 1 open
-- [openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): 1 merged · 1 open
+- [openclaw](https://github.com/openclaw/openclaw): [48 merged](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) · [20 open](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen)
+- [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): [13 merged](https://github.com/OrchestratorInc/agent-orchestrator/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged)
+- [orca](https://github.com/stablyai/orca): [6 merged](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) · [1 open](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen)
+- [Paradev](https://github.com/ParadevAI/Paradev): [5 merged](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) · [10 open](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen)
+- [networking](https://github.com/cb7chaitanya/networking): [3 merged](https://github.com/cb7chaitanya/networking/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) · [1 open](https://github.com/cb7chaitanya/networking/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen)
+- [ossdotnow](https://github.com/collabute/ossdotnow): [2 merged](https://github.com/collabute/ossdotnow/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged)
+- [opencode](https://github.com/anomalyco/opencode): [1 merged](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) · [1 open](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen)
+- [openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise): [1 merged](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) · [1 open](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen)
 <!-- OSS:END -->
-
-**Open PRs, in review** (updated daily)
-
-<!-- OPEN:START -->
-<details>
-<summary>openclaw: 20 open</summary>
-
-- [#210094](https://github.com/openclaw/openclaw/pull/210094): improve(memory): warn while a hung embedding batch blocks indexing
-- [#210077](https://github.com/openclaw/openclaw/pull/210077): fix(llama-cpp): offer thinking levels for enable_thinking templates
-- [#208273](https://github.com/openclaw/openclaw/pull/208273): fix(doctor): gateway-health lint misses unavailable plugins and warnings
-- [#206888](https://github.com/openclaw/openclaw/pull/206888): fix(whatsapp): "Media failed." replies give no cause in the Gateway log
-- [#206873](https://github.com/openclaw/openclaw/pull/206873): fix(talk): voice consult with no answer promises a follow-up
-- [#206865](https://github.com/openclaw/openclaw/pull/206865): fix(talk): native Talk fails to speak replies over tts.maxTextLength
-- [#206844](https://github.com/openclaw/openclaw/pull/206844): fix(voice-call): call stops answering the callee after a failed greeting
-- [#206833](https://github.com/openclaw/openclaw/pull/206833): fix(voice-call): per-number TTS voice is ignored on streaming calls
-- [#206832](https://github.com/openclaw/openclaw/pull/206832): fix(voice-call): second inbound caller is held forever while a call runs
-- [#206831](https://github.com/openclaw/openclaw/pull/206831): fix(cli): infer tts voice-note example names a file it never writes
-- [#206719](https://github.com/openclaw/openclaw/pull/206719): fix(android): a failed Talk reply disappears behind "Listening"
-- [#206718](https://github.com/openclaw/openclaw/pull/206718): fix(android): Talk loops on "Speech error" when the speech language is unsupported
-- [#206493](https://github.com/openclaw/openclaw/pull/206493): fix(voice-call): end the call when its STT session stops mid-call
-- [#206490](https://github.com/openclaw/openclaw/pull/206490): fix(tts): explain when /tts latest skips a reply over the length limit
-- [#206488](https://github.com/openclaw/openclaw/pull/206488): fix(talk): keep dictation running when an STT reconnect attempt fails
-- [#206469](https://github.com/openclaw/openclaw/pull/206469): fix(ui): say HTTPS or localhost when the mic is unavailable on plain HTTP
-- [#206452](https://github.com/openclaw/openclaw/pull/206452): fix(discord): log why a dropped voice session ended and rejoin autoJoin
-- [#206077](https://github.com/openclaw/openclaw/pull/206077): fix(ios): stop showing Listening after Talk fails to restart capture
-- [#205319](https://github.com/openclaw/openclaw/pull/205319): docs: show how to make local whisper.cpp detect the spoken language
-- [#195175](https://github.com/openclaw/openclaw/pull/195175): fix(android): notify when an automation result is delivered
-
-</details>
-
-<details>
-<summary>Paradev: 10 open</summary>
-
-- [#10313](https://github.com/ParadevAI/Paradev/pull/10313): fix(plugins): track Codex MCP tables after Codex rewrites config.toml
-- [#10311](https://github.com/ParadevAI/Paradev/pull/10311): fix(chat): keep a restarted chat running when Resume is clicked
-- [#10310](https://github.com/ParadevAI/Paradev/pull/10310): fix(agent-setup): keep a user's tighter mode on managed config files
-- [#10309](https://github.com/ParadevAI/Paradev/pull/10309): fix(plugins): quote dotted Codex MCP server names
-- [#10298](https://github.com/ParadevAI/Paradev/pull/10298): fix(chat-runtime): open Codex chats at the workspace's real path
-- [#10252](https://github.com/ParadevAI/Paradev/pull/10252): fix(agent-setup): stop OpenCode V2 reporting the V1 notify plugin as failed
-- [#10251](https://github.com/ParadevAI/Paradev/pull/10251): fix(cli): ship the Codex and Pi ACP adapters with their own dependencies
-- [#10249](https://github.com/ParadevAI/Paradev/pull/10249): fix(host-service): re-point a workspace after its worktree is moved
-- [#10243](https://github.com/ParadevAI/Paradev/pull/10243): fix(host-service): recheck trustd when adopting a pty-daemon
-- [#10241](https://github.com/ParadevAI/Paradev/pull/10241): fix(host-service): name the main checkout config a workspace inherits
-
-</details>
-
-<details>
-<summary>opencode: 1 open</summary>
-
-- [#63199](https://github.com/anomalyco/opencode/pull/63199): fix(core): keep files when a patch move only changes case
-
-</details>
-
-<details>
-<summary>networking: 1 open</summary>
-
-- [#51](https://github.com/cb7chaitanya/networking/pull/51): feat: distribute DNS cache and TCP service discovery via gossip
-
-</details>
-
-<details>
-<summary>openclaw-enterprise: 1 open</summary>
-
-- [#3273](https://github.com/openclaw/openclaw-enterprise/pull/3273): feat(console): follow the system dark appearance
-
-</details>
-
-<details>
-<summary>orca: 1 open</summary>
-
-- [#33519](https://github.com/stablyai/orca/pull/33519): fix(jira): find an issue by its bare number in Tasks → Jira
-
-</details>
-<!-- OPEN:END -->
 
 ## 📫 Links
 
