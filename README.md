@@ -88,10 +88,10 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 <!-- OSS:START -->
 | Project | Merged | Open |
 | :-- | :-: | :-: |
-| [openclaw](https://github.com/openclaw/openclaw) | [48](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [20](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
+| [openclaw](https://github.com/openclaw/openclaw) | [50](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [18](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
 | [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | [13](https://github.com/OrchestratorInc/agent-orchestrator/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | – |
 | [orca](https://github.com/stablyai/orca) | [6](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [1](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
-| [Paradev](https://github.com/ParadevAI/Paradev) | [5](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [10](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
+| [Paradev](https://github.com/ParadevAI/Paradev) | [5](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [11](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
 | [networking](https://github.com/cb7chaitanya/networking) | [3](https://github.com/cb7chaitanya/networking/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [1](https://github.com/cb7chaitanya/networking/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
 | [ossdotnow](https://github.com/collabute/ossdotnow) | [2](https://github.com/collabute/ossdotnow/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | – |
 | [opencode](https://github.com/anomalyco/opencode) | [1](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [1](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
