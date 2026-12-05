@@ -83,21 +83,6 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 - [openclaw#183706](https://github.com/openclaw/openclaw/pull/183706): goals created mid-turn keep running after delegated work
 - [opencode#59144](https://github.com/anomalyco/opencode/pull/59144): macOS Cmd+Q finishes quitting after shutdown (builds on my diagnosis in [#58949](https://github.com/anomalyco/opencode/pull/58949))
 
-**PRs by project** (updated daily)
-
-<!-- OSS:START -->
-| Project | Merged | Open |
-| :-- | :-: | :-: |
-| [openclaw](https://github.com/openclaw/openclaw) | [50](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [11](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
-| [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | [13](https://github.com/OrchestratorInc/agent-orchestrator/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | – |
-| [orca](https://github.com/stablyai/orca) | [6](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [1](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
-| [Paradev](https://github.com/ParadevAI/Paradev) | [5](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [16](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
-| [networking](https://github.com/cb7chaitanya/networking) | [3](https://github.com/cb7chaitanya/networking/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [1](https://github.com/cb7chaitanya/networking/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
-| [ossdotnow](https://github.com/collabute/ossdotnow) | [2](https://github.com/collabute/ossdotnow/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | – |
-| [opencode](https://github.com/anomalyco/opencode) | [1](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [1](https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
-| [openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) | [1](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) | [1](https://github.com/openclaw/openclaw-enterprise/pulls?q=is%3Apr+author%3Aanmol0b+is%3Aopen) |
-<!-- OSS:END -->
-
 ## 📫 Links
 
 [Website](https://anmol0b.xyz) · [Twitter](https://twitter.com/anmol0b) · [LinkedIn](https://www.linkedin.com/in/anmol0b/) · [Email](mailto:anmolbhardwajinv@gmail.com)
