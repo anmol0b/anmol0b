@@ -30,7 +30,7 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 
 ## 🦞 Open source
 
-**[OpenClaw](https://github.com/openclaw/openclaw)**: fixes across the macOS app, Templates, Android, Talk and the Gateway. Credited in the release notes of 10 releases, from [2026.10.8](https://github.com/openclaw/openclaw/releases/tag/v2026.10.8) to [2026.12.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1). Selected:
+**[OpenClaw](https://github.com/openclaw/openclaw)**: fixes across the macOS app, Templates, Android, Talk, local models and the Gateway. Credited in the release notes of 12 releases, from [2026.10.8](https://github.com/openclaw/openclaw/releases/tag/v2026.10.8) to [2026.12.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.4). Selected:
 
 - [#187000](https://github.com/openclaw/openclaw/pull/187000): the macOS app no longer quits with "Client credentials unavailable" after an in-place update
 - [#186107](https://github.com/openclaw/openclaw/pull/186107): iMessage replies keep working after app updates, without re-granting Automation
@@ -40,6 +40,9 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 - [#187734](https://github.com/openclaw/openclaw/pull/187734) / [#187664](https://github.com/openclaw/openclaw/pull/187664): the macOS app keeps secrets and Gateway auth when a config save fails or Tailscale exposure is turned off
 - [#192394](https://github.com/openclaw/openclaw/pull/192394) / [#194782](https://github.com/openclaw/openclaw/pull/194782): Android offers retry on a TLS timeout and stops reconnecting to a Gateway that never connected
 - [#206609](https://github.com/openclaw/openclaw/pull/206609): Android Talk explains what to do when mic access is permanently denied, instead of doing nothing
+- [#206718](https://github.com/openclaw/openclaw/pull/206718) / [#206719](https://github.com/openclaw/openclaw/pull/206719): Android Talk stops looping on "Speech error" for an unsupported language, and a failed reply stays visible instead of hiding behind "Listening"
+- [#206469](https://github.com/openclaw/openclaw/pull/206469): Talk and dictation say the dashboard needs HTTPS or localhost when the mic is unavailable over plain HTTP
+- [#210094](https://github.com/openclaw/openclaw/pull/210094) / [#210077](https://github.com/openclaw/openclaw/pull/210077): memory warns while a hung embedding batch blocks indexing; llama.cpp offers thinking levels for `enable_thinking` templates
 - [#191950](https://github.com/openclaw/openclaw/pull/191950) / [#182919](https://github.com/openclaw/openclaw/pull/182919): Talk stops claiming cancelled work finished; the GPT-Live relay survives output arriving before mic input
 - [Full list →](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged)
 
@@ -81,7 +84,17 @@ Most of my open-source work is fixing bugs in AI agent tools: [OpenClaw](https:/
 - [openclaw#198444](https://github.com/openclaw/openclaw/pull/198444): repository refresh failures keep their Git diagnostics (with roboclaw)
 - [openclaw#187478](https://github.com/openclaw/openclaw/pull/187478): catch empty typing avatars in remote-draft tests (with roboclaw)
 - [openclaw#183706](https://github.com/openclaw/openclaw/pull/183706): goals created mid-turn keep running after delegated work
+- [openclaw#212738](https://github.com/openclaw/openclaw/pull/212738): streaming voice calls use each number's own TTS voice (carries my [#206833](https://github.com/openclaw/openclaw/pull/206833))
+- [openclaw#212712](https://github.com/openclaw/openclaw/pull/212712): voice calls keep answering after a failed greeting (carries my [#206844](https://github.com/openclaw/openclaw/pull/206844))
+- [openclaw#212736](https://github.com/openclaw/openclaw/pull/212736): Talk stops promising a follow-up when a voice consult has no answer (carries my [#206873](https://github.com/openclaw/openclaw/pull/206873))
+- [openclaw#212725](https://github.com/openclaw/openclaw/pull/212725): WhatsApp explains failed media replies without logging private errors (carries my [#206888](https://github.com/openclaw/openclaw/pull/206888))
+- [openclaw#212703](https://github.com/openclaw/openclaw/pull/212703): `infer tts` reports the metadata it wrote and fixes the voice-note example (carries my [#206831](https://github.com/openclaw/openclaw/pull/206831))
 - [opencode#59144](https://github.com/anomalyco/opencode/pull/59144): macOS Cmd+Q finishes quitting after shutdown (builds on my diagnosis in [#58949](https://github.com/anomalyco/opencode/pull/58949))
+- With roboclaw, on issues I reported, diagnosed or asked for:
+  - Local model setup for Ollama, LM Studio, llama.cpp, vLLM, SGLang, oMLX and Apple Foundation Models: [#211526](https://github.com/openclaw/openclaw/pull/211526) · [#211542](https://github.com/openclaw/openclaw/pull/211542) · [#211755](https://github.com/openclaw/openclaw/pull/211755) · [#211808](https://github.com/openclaw/openclaw/pull/211808) · [#212804](https://github.com/openclaw/openclaw/pull/212804) · [#212388](https://github.com/openclaw/openclaw/pull/212388) · [#212420](https://github.com/openclaw/openclaw/pull/212420) · [#212423](https://github.com/openclaw/openclaw/pull/212423) · [#212840](https://github.com/openclaw/openclaw/pull/212840) · [#212348](https://github.com/openclaw/openclaw/pull/212348) · [#212424](https://github.com/openclaw/openclaw/pull/212424) · [#212339](https://github.com/openclaw/openclaw/pull/212339) · [#211734](https://github.com/openclaw/openclaw/pull/211734) · [#211711](https://github.com/openclaw/openclaw/pull/211711)
+  - Memory indexing and model-fit reporting: [#211530](https://github.com/openclaw/openclaw/pull/211530) · [#211625](https://github.com/openclaw/openclaw/pull/211625) · [#212417](https://github.com/openclaw/openclaw/pull/212417) · [#211795](https://github.com/openclaw/openclaw/pull/211795) · [#212390](https://github.com/openclaw/openclaw/pull/212390)
+  - Local model docs: [#212441](https://github.com/openclaw/openclaw/pull/212441) · [#212454](https://github.com/openclaw/openclaw/pull/212454) · [#212394](https://github.com/openclaw/openclaw/pull/212394) · [#211626](https://github.com/openclaw/openclaw/pull/211626)
+  - Voice Wake routing guidance: [#206763](https://github.com/openclaw/openclaw/pull/206763)
 
 ## 📫 Links
 
