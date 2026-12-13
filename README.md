@@ -2,7 +2,7 @@
 
 AI engineer. I work on agent tooling and write Rust.
 
-I've had **85 PRs merged** into the AI agent tools developers use every day: [OpenClaw](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged), [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged), [Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged), [Paradev](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) and [opencode](https://github.com/anomalyco/opencode/pull/58144). OpenClaw has credited me in 15 releases.
+I've had **85 PRs merged** into AI agent tools developers use every day, including [OpenClaw](https://github.com/openclaw/openclaw), [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), [Orca](https://github.com/stablyai/orca), [Paradev](https://github.com/ParadevAI/Paradev) and [opencode](https://github.com/anomalyco/opencode). OpenClaw has credited me in 15 releases.
 
 &nbsp;
 
@@ -14,11 +14,10 @@ I've had **85 PRs merged** into the AI agent tools developers use every day: [Op
 
 **Recent fixes**
 
-- OpenClaw: [macOS app stays up after in-place updates](https://github.com/openclaw/openclaw/pull/187000)
-- OpenClaw: [channel tokens are no longer saved in plaintext](https://github.com/openclaw/openclaw/pull/201428)
-- Paradev: [finished subagents stop showing as running](https://github.com/ParadevAI/Paradev/pull/10317)
-- Agent Orchestrator: [sessions clean up their Docker containers](https://github.com/OrchestratorInc/agent-orchestrator/pull/3153)
-- Orca: [half-finished worktree deletes complete cleanly](https://github.com/stablyai/orca/pull/33209)
+- OpenClaw: macOS app stays up after in-place updates [#187000](https://github.com/openclaw/openclaw/pull/187000)
+- Paradev: finished subagents stop showing as running [#10317](https://github.com/ParadevAI/Paradev/pull/10317)
+- Agent Orchestrator: sessions clean up their Docker containers [#3153](https://github.com/OrchestratorInc/agent-orchestrator/pull/3153)
+- Orca: half-finished worktree deletes complete cleanly [#33209](https://github.com/stablyai/orca/pull/33209)
 
 &nbsp;
 
