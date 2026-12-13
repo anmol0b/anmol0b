@@ -1,60 +1,25 @@
-# Hi, I'm Anmol 👋
+### Hi, I'm Anmol 👋
 
-I build AI agent tooling and write Rust. Most of my open-source work is fixing bugs in AI agent apps like [OpenClaw](https://github.com/openclaw/openclaw), [Paradev](https://github.com/ParadevAI/Paradev), [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), [Orca](https://github.com/stablyai/orca) and [opencode](https://github.com/anomalyco/opencode).
+AI engineer. I work on agent tooling and write Rust.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+I've had **85 PRs merged** into the AI agent tools developers use every day: [OpenClaw](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged), [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged), [Orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged), [Paradev](https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged) and [opencode](https://github.com/anomalyco/opencode/pull/58144). OpenClaw has credited me in 15 releases.
 
-## 🔧 Projects
+&nbsp;
 
-| Project | What it does |
-| --- | --- |
-| **[AgentGauge](https://github.com/anmol0b/AgentGauge)** | Benchmarks AI coding agents on real bug fixes from your own codebase, in Docker sandboxes. Shows pass rate, cost and latency. |
-| **[parkring](https://github.com/anmol0b/parkring)** | Channels, queues, a work-stealing deque and a thread pool for Rust. Tested with loom, Miri, fuzzing and ThreadSanitizer. |
-| **[OpenClaw Templates](https://github.com/anmol0b/openclaw-templates)** | Nine ready-made engineering workflows for OpenClaw, like PR triage, CI failure triage and release notes. |
-| **[Trezo](https://github.com/Elyndor-Labs/Trezo-Ai)** | Onchain treasury for SaaS companies on Solana. |
-| **[Sentinel](https://github.com/anmol0b/Sentinel)** | Governance risk oracle for Solana DAOs. |
+**Building**
 
-## 🦞 Open source
+- [AgentGauge](https://github.com/anmol0b/AgentGauge): benchmarks coding agents on real bugs from your own codebase
+- [parkring](https://github.com/anmol0b/parkring): concurrency primitives for Rust, tested with loom, Miri and fuzzing
+- [OpenClaw Templates](https://github.com/anmol0b/openclaw-templates): ready-made engineering workflows for OpenClaw
 
-**[OpenClaw](https://github.com/openclaw/openclaw)** · credited in 15 releases · [all merged PRs →](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged)
+**Recent fixes**
 
-- [#187000](https://github.com/openclaw/openclaw/pull/187000) macOS app no longer quits after an in-place update
-- [#201428](https://github.com/openclaw/openclaw/pull/201428) channel tokens are no longer saved as plaintext
-- [#186107](https://github.com/openclaw/openclaw/pull/186107) iMessage replies keep working after app updates
-- [#187734](https://github.com/openclaw/openclaw/pull/187734) macOS app keeps secrets when a config save fails
-- [#216214](https://github.com/openclaw/openclaw/pull/216214) macOS Talk listens again after you pause and resume
-- [#194782](https://github.com/openclaw/openclaw/pull/194782) Android stops reconnecting to a Gateway that never connected
+- OpenClaw: [macOS app stays up after in-place updates](https://github.com/openclaw/openclaw/pull/187000)
+- OpenClaw: [channel tokens are no longer saved in plaintext](https://github.com/openclaw/openclaw/pull/201428)
+- Paradev: [finished subagents stop showing as running](https://github.com/ParadevAI/Paradev/pull/10317)
+- Agent Orchestrator: [sessions clean up their Docker containers](https://github.com/OrchestratorInc/agent-orchestrator/pull/3153)
+- Orca: [half-finished worktree deletes complete cleanly](https://github.com/stablyai/orca/pull/33209)
 
-**[Paradev](https://github.com/ParadevAI/Paradev)**
-
-- [#10317](https://github.com/ParadevAI/Paradev/pull/10317) finished subagents no longer show as running again
-- [#10304](https://github.com/ParadevAI/Paradev/pull/10304) resumed chats keep their reasoning effort and fast mode
-- [#9492](https://github.com/ParadevAI/Paradev/pull/9492) repo picker shows an error instead of loading forever
-
-**[Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)**
-
-- [#3153](https://github.com/OrchestratorInc/agent-orchestrator/pull/3153) cleans up a session's Docker containers when it ends
-- [#3700](https://github.com/OrchestratorInc/agent-orchestrator/pull/3700) detects a stuck updater and asks for a restart
-
-**[Orca](https://github.com/stablyai/orca)**
-
-- [#33209](https://github.com/stablyai/orca/pull/33209) finishes worktree deletes that Git left half-done
-- [#38086](https://github.com/stablyai/orca/pull/38086) CLI picks the right worktree from outside it
-
-**Elsewhere**
-
-- [opencode#58144](https://github.com/anomalyco/opencode/pull/58144) fixes plugin output showing as bare text in the TUI
-- [networking#23](https://github.com/cb7chaitanya/networking/pull/23) TCP timestamps for RTT and PAWS
-- [networking#18](https://github.com/cb7chaitanya/networking/pull/18) SYN backlog and SYN flood protection
-
-**Co-authored**: maintainers merged my commits in OpenClaw [#200303](https://github.com/openclaw/openclaw/pull/200303), [#200300](https://github.com/openclaw/openclaw/pull/200300), [#212738](https://github.com/openclaw/openclaw/pull/212738), [#212712](https://github.com/openclaw/openclaw/pull/212712), [#212736](https://github.com/openclaw/openclaw/pull/212736), [#212725](https://github.com/openclaw/openclaw/pull/212725) and [#212703](https://github.com/openclaw/openclaw/pull/212703).
-
-## 📫 Links
+&nbsp;
 
 [Website](https://anmol0b.xyz) · [Twitter](https://twitter.com/anmol0b) · [LinkedIn](https://www.linkedin.com/in/anmol0b/) · [Email](mailto:anmolbhardwajinv@gmail.com)
