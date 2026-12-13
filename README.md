@@ -4,7 +4,10 @@ AI engineer. I work on agent tooling and write Rust.
 
 I've had **85 PRs merged** into AI agent tools developers use every day, including [OpenClaw](https://github.com/openclaw/openclaw), [Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator), [Orca](https://github.com/stablyai/orca), [Paradev](https://github.com/ParadevAI/Paradev) and [opencode](https://github.com/anomalyco/opencode). OpenClaw has credited me in 15 releases.
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anmol0b&theme=transparent" alt="Contributions in the last year" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anmol0b/anmol0b/output/grid-dark.svg" />
+  <img src="https://raw.githubusercontent.com/anmol0b/anmol0b/output/grid.svg" alt="Contribution grid" width="100%" />
+</picture>
 
 &nbsp;
 
