@@ -2,24 +2,24 @@
 
 AI engineer. I work on agent tooling and write Rust.
 
-I've had **86 PRs merged** into AI agent tools with **850k+ stars** between them, and OpenClaw has credited me in **21 releases**.
+I've had **86 PRs merged** into AI agent tools with **850k+ stars** between them, and OpenClaw has credited me in **22 releases**.
 
 <table>
   <tr>
     <td align="center" width="150">
       <a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged"><img src="https://avatars.githubusercontent.com/u/252820863?s=96&v=4" width="44" alt="OpenClaw" /></a><br />
       <b>OpenClaw</b><br />
-      <sub>61 merged · 396k ★</sub>
+      <sub>61 merged · 397k ★</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/anomalyco/opencode/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged"><img src="https://avatars.githubusercontent.com/u/66570915?s=96&v=4" width="44" alt="opencode" /></a><br />
       <b>opencode</b><br />
-      <sub>1 merged · 234k ★</sub>
+      <sub>1 merged · 235k ★</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged"><img src="https://avatars.githubusercontent.com/u/127256420?s=96&v=4" width="44" alt="Orca" /></a><br />
       <b>Orca</b><br />
-      <sub>6 merged · 195k ★</sub>
+      <sub>6 merged · 201k ★</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/ParadevAI/Paradev/pulls?q=is%3Apr+author%3Aanmol0b+is%3Amerged"><img src="https://avatars.githubusercontent.com/u/242687620?s=96&v=4" width="44" alt="Paradev" /></a><br />
