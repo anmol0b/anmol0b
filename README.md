@@ -1,7 +1,6 @@
 ### Hi, I'm Anmol 👋
 
 AI engineer. I work on agent tooling and write Rust.
-
 I've had **86 PRs merged** into AI agent tools with **850k+ stars** between them, and OpenClaw has credited me in **22 releases**.
 
 <table>
